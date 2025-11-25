@@ -72,11 +72,11 @@ export const gridItems = [
 export const projects = [
   {
     id: 1,
-    title: "Continental Battries - E-commerce Platform",
-    des: "Continental Battery is a leading U.S. battery distributor offering automotive, commercial, marine, and renewable energy power solutions.",
-    img: "/p1.jpg",
+    title: "Magenta Mobility- EV solutions for logistics and transportation",
+    des: "Magenta mobility (Web application) managing both UI and business logic for onboarding of drivers, onboarding of Vehicle, management of supervisors, and admin role.",
+    img: "/p1.png",
     // iconLists: ["/re.svg", "/tail.svg", "/js.png", "/node.png", "/mongodb.png"],
-    link: "https://www.continentalbattery.com/",
+    link: "https://www.magentamobility.com/",
   },
   {
     id: 2,
@@ -108,24 +108,24 @@ export const projects = [
 export const testimonials = [
   {
     quote:
-      "I had the wonderful privilege of working with Syed. He had a great knack of identifying bugs which otherwise wouldn’t have been noticed at all. His insight has helped us ship some great products to Market!",
-    name: "Richard Valsalan",
+      "I had the wonderful privilege of working with Rashi. She had a great knack of identifying bugs which otherwise wouldn’t have been noticed at all. Her insight has helped us ship some great products to Market!",
+    name: "Syed Hisham Ali",
     // image: "/ar.webp",
-    title: "Associate Technical Architect",
+    title: "Co-worker",
   },
   {
     quote:
-      "Hisham's dedication and attention to detail really impressed me. The project was delivered on time with exceptional quality. He’s truly passionate about development and it shows in his work.",
-    name: "Rashi Jain",
+      "Rashi's dedication and attention to detail really impressed me. The project was delivered on time with exceptional quality. She’s truly passionate about development and it shows in her work.",
+    name: "Ananya Mishra",
     // image: "/mm.webp",
     title: "Co-Worker",
   },
   {
     quote:
-      "From start to finish, Huzaif ensured clear communication and delivered beyond expectations. His ability to merge design with functionality makes him stand out as a developer.",
-    name: "Suleman Khan",
+      "From start to finish, Rashi ensured clear communication and delivered beyond expectations. Her ability to merge design with functionality makes him stand out as a developer.",
+    name: "Riya Budhani",
     // image:"/sk.webp",
-    title: "Director at Innovatech",
+    title: "Co-worker",
   },
 ];
 
@@ -167,12 +167,12 @@ export const companies = [
     img: "/adobe.png",
     nameImg: "/adobe.png",
   },
-  {
-    id: 6,
-    name: "Oracle NetSuite",
-    img: "/oracle.png",
-    nameImg: "/oracle.png",
-  },
+  // {
+  //   id: 6,
+  //   name: "Oracle NetSuite",
+  //   img: "/oracle.png",
+  //   nameImg: "/oracle.png",
+  // },
 ];
 
 export const workExperience = [
@@ -212,7 +212,7 @@ export const socialMedia = [
   {
     id: 1,
     img: "/git.svg",
-    link: "https://github.com/SyedHishamAli"
+    link: "https://github.com/Rashijain19"
   },
   // {
   //   id: 2,
@@ -221,6 +221,6 @@ export const socialMedia = [
   {
     id: 3,
     img: "/link.svg",
-    link: "https://www.linkedin.com/in/shali96/"
+    link: "https://www.linkedin.com/in/rashi-jain-082108245/"
   },
 ];

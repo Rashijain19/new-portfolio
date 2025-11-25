@@ -57,7 +57,7 @@ const Hero = () => {
           />
 
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi! My name is Hisham, an ISTQB Certified Test Engineer.
+            Hi! I’m Rashi, delivering quality… and emotional damage to buggy code.
           </p>
 
           <a href="#about">

@@ -7,7 +7,7 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "I'm Syed Hisham",
+  title: "I'm Rashi Jain",
   description: "Stunning Modern & Minimal Portfolio Website",
 };
 
