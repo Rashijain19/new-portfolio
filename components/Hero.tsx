@@ -57,7 +57,7 @@ const Hero = () => {
           />
 
           <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-            Hi! I’m Rashi, delivering quality… and emotional damage to buggy code.
+            Hi! I’m Rashi, a Test Engineer dedicated to delivering reliable, user-focused software.
           </p>
 
           <a href="#about">
